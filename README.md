@@ -1,20 +1,24 @@
-# Catálogo - Yadriel Technology
+# Catálogo — JOSBYTE TECHNOLOGY
 
-Sitio estático del catálogo. Listo para Netlify + Google Search Console.
+Sitio estático de una sola página con el catálogo de equipos de JOSBYTE TECHNOLOGY.
+
+## Contacto
+
+- Correo: josbyteadmin@gmail.com
+- Instagram: https://www.instagram.com/josbyte_technology/
 
 ## Archivos
-- `index.html` - tienda principal
-- `google0c51c3eb86966136.html` - verificación de Google (NO borrar, debe quedar en la raíz)
-- `robots.txt` - permite todo + sitemap
-- `sitemap.xml` - cambia `https://TU-SITIO.netlify.app` por tu URL real de Netlify
-- `netlify.toml` - publish = "." para servir desde la raíz
 
-## Deploy en Netlify
-1. Netlify -> Add new site -> Import from GitHub -> `yadrieltechnologies/catalogo`
-2. Build command: vacío, Publish directory: `.` (o `.` ya configurado en netlify.toml)
-3. Deploy, luego verifica que abre: `https://TU-SITIO.netlify.app/google0c51c3eb86966136.html`
-4. En Google Search Console dale a Verificar.
+- `index.html` — página principal (estilos, logo e imágenes de productos incrustados)
+- `google0c51c3eb86966136.html` — verificación de Google (no borrar; debe quedar en la raíz)
+- `robots.txt` — permite el rastreo e indica el sitemap
+- `sitemap.xml` — URLs del sitio
+- `netlify.toml` — configuración opcional si se publica en Netlify
 
-## Después del deploy
-1. Reemplaza `TU-SITIO.netlify.app` en `sitemap.xml` y `robots.txt` por tu dominio real.
-2. Re-subir y en Search Console -> Sitemaps -> agregar `/sitemap.xml`.
+## Publicación
+
+GitHub Pages sirve la rama `main` desde la raíz del repositorio:
+
+https://yadrieltechnologies.github.io/catalogo/
+
+Para actualizar el sitio, haz commit y push a `main`; GitHub Pages reconstruye automáticamente en unos minutos.

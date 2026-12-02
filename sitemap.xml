@@ -1,23 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- TODO: reemplaza https://TU-SITIO.netlify.app por tu URL real de Netlify -->
   <url>
-    <loc>https://TU-SITIO.netlify.app/</loc>
+    <loc>https://yadrieltechnologies.github.io/catalogo/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://TU-SITIO.netlify.app/#catalogo</loc>
+    <loc>https://yadrieltechnologies.github.io/catalogo/#catalogo</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://TU-SITIO.netlify.app/#servicios</loc>
+    <loc>https://yadrieltechnologies.github.io/catalogo/#servicios</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://TU-SITIO.netlify.app/#ubicacion</loc>
+    <loc>https://yadrieltechnologies.github.io/catalogo/#contacto</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
